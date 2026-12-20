@@ -1,3 +1,5 @@
+"""Write the one-line alarm clock review entry, exactly, with no newline."""
+
 import os
 import tempfile
 
